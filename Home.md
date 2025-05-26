@@ -26,7 +26,7 @@ ___
 ___
 
 
-<img src="https://github.com/aibolem/tbIicsap/blob/gh-pages/iruckpocket/Precession_and_seasons.svg" target="_blank">
+<a href="https://en.wikipedia.org/wiki/Apsidal_precession" target="_blank">шikipeძia</a><img src="https://github.com/aibolem/tbIicsap/blob/gh-pages/iruckpocket/Precession_and_seasons.svg" >
 
 
 თქვეჼი ბოჼა ჼორჩი
