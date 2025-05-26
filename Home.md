@@ -21,6 +21,14 @@ https://aibolem.github.io/tbIicsap/index.html
 
 [List_of_logic_symbols](https://en.wikipedia.org/wiki/List_of_logic_symbols)
 
+___
+
+___
+
+
+<img src="https://github.com/aibolem/tbIicsap/blob/gh-pages/iruckpocket/Precession_and_seasons.svg">
+
+
 თქვეჼი ბოჼა ჼორჩი
 
 **ლი ბ.** 
