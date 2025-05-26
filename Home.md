@@ -19,6 +19,8 @@ https://aibolem.github.io/tbIicsap/index.html
 [![image](https://github.com/user-attachments/assets/4e2edc55-2a59-4ac3-954c-0d2c5266d1f3)
 ](https://www.google.se/search?q=symbIOs+p%C3%A5+svenska&sca_esv=ab3097f77ca85e57&rlz=1C1GCEU_enFR1161FR1161&sxsrf=AE3TifNbNW_cYsZWP4fU9AqFAvnPTzWrSw%3A1748260088747&ei=-FQ0aK-mLfiakdUPo-jroAI&ved=0ahUKEwivgsKsiMGNAxV4TaQEHSP0GiQQ4dUDCBA&uact=5&oq=symbIOs+p%C3%A5+svenska&gs_lp=Egxnd3Mtd2l6LXNlcnAiE3N5bWJJT3MgcMOlIHN2ZW5za2EyBhAAGBYYHjIFEAAY7wUyBRAAGO8FMgUQABjvBTIIEAAYgAQYogRI_lNQ8QRY0U5wAngBkAEAmAGTAaABgAiqAQQxMC4zuAEDyAEA-AEBmAIPoALACcICChAAGLADGNYEGEfCAg0QABiABBiwAxhDGIoFwgIOEAAYsAMY5AIY1gTYAQHCAhkQLhiABBiwAxjRAxhDGMcBGMgDGIoF2AEBwgIWEC4YgAQYsAMYQxjUAhjIAxiKBdgBAcICERAuGIAEGMcBGMsBGI4FGK8BwgIIEAAYgAQYywHCAg4QLhiABBjHARjLARivAcICIBAuGIAEGMcBGMsBGI4FGK8BGJcFGNwEGN4EGOAE2AEBwgIKEAAYgAQYChjLAcICBRAAGIAEwgIOEC4YgAQY0QMYxwEYywHCAgoQLhiABBgKGMsBwgIGEAAYDRgewgIIEAAYogQYiQWYAwCIBgGQBhG6BgYIARABGAmSBwQxMS40oAezQbIHAzkuNLgHlwk&sclient=gws-wiz-serp)
 
+[List_of_logic_symbols](https://en.wikipedia.org/wiki/List_of_logic_symbols)
+
 თქვეჼი ბოჼა ჼორჩი
 
 **ლი ბ.** 
