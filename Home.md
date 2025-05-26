@@ -2,6 +2,8 @@
 
 <img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="50"/><img src="https://github.com/aibolem/tbIicsap/blob/gh-pages/ibm.svg"> # hŒrAitage symbIOzz
 
+från extented TbIicsAP Mende'lёv kodbök ©reaQтО₽$ $₽ØтQÆ©¬
+
 მიმდინარეობს მუშაობა, ვითარცა ერთაეთ გავიხსენოდ h²o Д'эgÆჼeration, გენეტიკური გზით. სწავლა სიბერემდეო. განა ჭაღარა სიბæრია სხვისია?! ისევე როგორც კლასიკµრი მოციკვა!
 
 # ASCII 2465 SYMbOls
