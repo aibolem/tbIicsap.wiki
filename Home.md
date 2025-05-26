@@ -26,7 +26,7 @@ ___
 ___
 
 
-<img src="https://github.com/aibolem/tbIicsap/blob/gh-pages/iruckpocket/Precession_and_seasons.svg">
+<img src="https://github.com/aibolem/tbIicsap/blob/gh-pages/iruckpocket/Precession_and_seasons.svg" target="_blank">
 
 
 თქვეჼი ბოჼა ჼორჩი
