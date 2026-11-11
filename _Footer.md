@@ -1,3 +1,5 @@
+[ASCII](https://en.wikipedia.org/wiki/ASCII)
+
 https://www.ascii-codes.com/cp866.html
 
 <img width="742" height="539" alt="image" src="https://github.com/user-attachments/assets/27c5d325-6aef-4937-92d9-efc0616be811" />
