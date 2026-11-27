@@ -2,7 +2,9 @@
 
 lokalt: file:///H:/Users/B2/Documents_A_K/georgien%20fr/technical-details/Byt_paket/OVH/ASCII%20and%20HTML%20Codes/ASCIIandHTMLcodes.html
 
+lokalt_2:  G:\Clones_github\tbIicsap
 
+___
 
 ASCII (P჻)
 
