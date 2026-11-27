@@ -1,5 +1,9 @@
 [Welcome to the tbIicsap wiki!](https://github.com/aibolem/tbIicsap/wiki/Home)
 
+lokalt: file:///H:/Users/B2/Documents_A_K/georgien%20fr/technical-details/Byt_paket/OVH/ASCII%20and%20HTML%20Codes/ASCIIandHTMLcodes.html
+
+
+
 ASCII (P჻)
 
 <img src="https://raw.githubusercontent.com/aibolem/WebWorldWind/refs/heads/master/examples/data/blageos.png" height="50"/><img src="https://github.com/aibolem/tbIicsap/blob/gh-pages/ibm.svg"> # hŒrAitage symbIOzz
