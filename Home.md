@@ -29,6 +29,16 @@ ___
 
 ___
 
+# [iruckpocket/jstrings](https://aibolem.github.io/tbIicsap/iruckpocket/jstrings.html)
+
+https://aibolem.github.io/tbIicsap/iruckpocket/jstrings.html
+
+
+<img width="942" height="540" alt="image" src="https://github.com/user-attachments/assets/a11ebc26-dc85-4422-8264-45683df4915d" />
+
+___
+___
+
 way: https://en.wikipedia.org/wiki/Orbit_of_the_Moon
 
 <a href="https://en.wikipedia.org/wiki/Apsidal_precession" target="_blank">шikipeძia</a><img src="https://github.com/aibolem/tbIicsap/blob/gh-pages/iruckpocket/Precession_and_seasons.svg" >
